@@ -1,0 +1,82 @@
+/* General page styling */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #ffe29f, #ff7e5f);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    min-height: 100vh;
+    color: #333;
+}
+
+
+h1, h4 {
+    text-align: center;
+    color: #fff;
+}
+
+
+input[type="text"] {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 25px;
+    width: 250px;
+    margin-right: 10px;
+    outline: none;
+    
+}
+
+input[type="submit"] {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    background-color: #ff7e5f;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+
+}
+
+input[type="submit"]:hover {
+    background-color: #ff6a3d;
+}
+
+table {
+    border-collapse: collapse;
+    margin-top: 20px;
+    width: 100%;
+    max-width: 600px;
+    background:#faf7f7;
+    border-radius: 15px;
+}
+
+table, th, td {
+    border: 1px solid #c5bdbd;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: center;
+}
+
+/* Links inside table */
+a {
+    color: #ff7e5f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #4d77ff;
+}
+
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 700px;
+}
